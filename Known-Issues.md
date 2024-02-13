@@ -26,3 +26,7 @@ echo 'Defaults !fqdn' > /etc/sudoers.d/wanpad
 ## Configuration under `/usr/local/`
 
 We should put our configuration under `/usr/local/etc/` as much as possible.
+
+## Remove binaries
+
+We should remove node_exporter binaries.
