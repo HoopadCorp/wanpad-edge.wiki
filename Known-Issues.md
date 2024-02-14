@@ -5,14 +5,10 @@ You may encounter the following known issues.
 
 We should rewrite all scripts using pure POSIX shell.
 
-## `/wanpad-edge/maintenance/startup_cmd.sh`
+## `/usr/local/share/wanpad/maintenance/startup_cmd.sh`
 
 It should set the hostname before regenerating new host keys for SSH."
 
-## Configuration under `/usr/local/`
+## Makefile cleaning
 
-We should put our configuration under `/usr/local/etc/` as much as possible.
-
-## Remove binaries
-
-We should remove node_exporter binaries.
+We should clean our Makefile to have better code style and debug functionality. 
